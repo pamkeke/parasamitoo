@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sam</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#000;
+            color:white;
+            font-family:Georgia, serif;
+        }
+
+        section{
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:40px;
+        }
+
+        h1{
+            font-size:60px;
+            font-weight:300;
+            margin-bottom:20px;
+        }
+
+        h2{
+            font-size:45px;
+            font-weight:300;
+            margin-bottom:25px;
+        }
+
+        p{
+            color:#cfcfcf;
+            font-size:20px;
+            line-height:1.8;
+            max-width:700px;
+        }
+
+        button{
+            margin-top:40px;
+            background:white;
+            color:black;
+            border:none;
+            padding:15px 35px;
+            border-radius:50px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        video, img{
+            max-width:90%;
+            border-radius:12px;
+            margin-top:10px;
+        }
+
+        .fotos{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- 1 INICIO -->
+<section id="inicio">
+
+    <h1>hola, sam.</h1>
+
+    <p>
+        más bien, miaumorcito 🩶
+        <br><br>
+        con amor :3
+    </p>
+
+    <button onclick="document.getElementById('segunda').scrollIntoView({behavior:'smooth'})">
+        comenzar
+    </button>
+
+</section>
+
+<!-- 2 TEXTO -->
+<section id="segunda">
+
+    <h2>si abriste esto...</h2>
+
+    <p>
+        gracias por otra oportunidad
+        <br><br>
+        quizá no es mucho, pero es una parte de mi corazoncito.
+    </p>
+
+</section>
+
+<!-- 3 VIDEO 1 -->
+<section id="video1">
+
+    <h2>recuerdas nuestras salidas?</h2>
+
+    <video controls>
+        <source src="video1.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<!-- 4 REFLEXIÓN -->
+<section id="reflexion">
+
+    <h2>hay más, y habrán más</h2>
+
+    <p>
+        sé que no hemos hecho las cosas bien
+        <br><br>
+        🩶 pero no quiero algo más si no es contigo 🩶
+    </p>
+
+</section>
+
+<!-- 5 FOTOS -->
+<section id="fotos">
+
+    <h2>tú y yo</h2>
+
+    <div class="fotos">
+        <img src="foto1.jpg" alt="foto1">
+        <img src="foto2.jpg" alt="foto2">
+    </div>
+
+</section>
+
+<!-- 6 VIDEO 2 -->
+<section id="video2">
+
+    <h2>Haciendo todo juntos uwu</h2>
+
+    <video controls>
+        <source src="video2.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<!-- 7 MÚSICA -->
+<section id="musica">
+
+    <h2>¿te acuerdas de esta canción? 🩶</h2>
+
+    <p>
+        siento que fue el inicio de lo más bonito
+        🩶 siempre será de nosotros uwu 💌
+    </p>
+
+    <a href="https://open.spotify.com/track/0hK68xBnKOVJhTsyveVL8n" target="_blank">
+        <button>
+            escuchala mientras sigues deslizando 🩶
+        </button>
+    </a>
+
+</section>
+
+</section>
+
+<!-- 8 CARTA -->
+<section id="carta">
+
+    <h2>para ti</h2>
+
+    <p>
+        Holi Sam,
+
+<br><br>
+
+Como te lo he dicho siempre, te quiero, te quiero tantísimo al punto que ya sabes que te amo. Eres de las mejores cosas que me han pasado. No quiero sonar exagerada, es en serio. Mi vida, la verdad, siempre se ha acostumbrado un poco al caos :c, pero llegaste tú y cambiaste todo: cómo me siento y cómo me comporto frente al mundo. Porque ahora sí quiero estar, sí quiero esforzarme por algo, por la relación, por ti, porque seas feliz y porque cumplamos las tantas cosas que tenemos. Eres la luz de mi vida, eres con quien quiero compartirlo todo y hacer todo.
+
+<br><br>
+
+Sé que también hemos sido complicados, pero eso nunca será un impedimento. Sé que también hemos tenido muchos intentos, pero no los hemos hecho bien, y por eso, después de todo este tiempo que llevamos hablando, siento que estamos dispuestos a hacerlo distinto, a hacerlo bien.
+
+<br><br>
+
+Porque, Sam, a pesar de todo, yo nunca te quiero perder. De verdad que cuando pasa algo así siento que se me derrumba todo, y no quiero que pienses que es por dependencia; es por amor, porque no sé cómo podría seguir después de perder a alguien que amo.
+
+<br><br>
+
+Quiero que hagamos todo juntos, que sigamos creando recuerdos, que seamos la relación que siempre quisimos. A pesar de nuestros malentendidos y diferencias, siento que eso también hace un poco más emocionante la relación. Después de todo, estoy segura de que quiero estar contigo y de que haré todo lo que sea necesario.
+
+<br><br>
+
+Te quiero montones, Sam. Eres y serás mi sueño eternamente. 🩶
+
+        <br><br>
+        gracias por existir. 💌
+    </p>
+
+</section>
+
+</body>
+</html>
